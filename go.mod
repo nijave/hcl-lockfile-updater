@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/hashicorp/go-version v1.9.0
 	github.com/spf13/pflag v1.1.0
-	github.com/zclconf/go-cty v1.20.0
+	github.com/zclconf/go-cty v1.20.1
 )
 
 require github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
